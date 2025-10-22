@@ -46,7 +46,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function checkCompletion() {
     if (placedCount === items.length) {
-      overlay.hidden = false;
+          overlay.style.display = 'flex';
     }
   }
 
@@ -57,6 +57,6 @@ document.addEventListener('DOMContentLoaded', () => {
       document.getElementById('items-area').appendChild(item);
     });
     placedCount = 0;
-    overlay.hidden = true;
+        overlay.style.display = 'none';
   });
 });
